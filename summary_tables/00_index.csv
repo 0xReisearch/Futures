@@ -1,0 +1,18 @@
+File,Section,Table,Note
+01_joint_tails_eleven_baskets.csv,Joint tails,"Eleven baskets, 3,500 steps",9 systems compared. Scores are geometric means relative to a random walk.
+02_joint_tails_five_institutional_baskets.csv,Joint tails,"Five institutional baskets, 1,820 steps",13 systems compared. Platt columns use one calibration step fitted on validation data.
+03_joint_tails_three_deep_archive_baskets.csv,Joint tails,"Three deep-archive institutional baskets, 1,500 steps",13 systems compared.
+04_joint_tails_physical_networks.csv,Joint tails,"Floods and storm waves, 560 steps",11 systems compared.
+05_joint_tails_four_mixed_baskets.csv,Joint tails,"Four mixed baskets, 1,120 steps",11 systems compared. Net return is the cumulative 4-basket sum.
+06_constrained_probabilities_delaware_flood_ladder.csv,Probabilities and unseen networks,"Delaware flood ladder, 500 rows, three seeds",10 systems compared on Symmetric (9 on Standard). Standard scores exceedance queries only. Symmetric scores exceedance and complement queries together. The last two columns use Symmetric.
+07_unseen_networks_rivers_and_power_grid.csv,Probabilities and unseen networks,River and power networks,10 systems compared per network. Ohio and power grid combined uses relative MAE geometric mean. Spike log loss includes Adapt-1 base relational mode (0.362068) and scale-stabilized relational mode (0.362938).
+08_cold_start_pages_packages_gauges_single_series.csv,Cold-start forecasting,"New pages, packages and gauges, one series at a time, CRPS",11 systems compared.
+09_cold_start_pages_packages_gauges_cross_series.csv,Cold-start forecasting,"New pages, packages and gauges, with earlier series, CRPS",8 systems compared.
+10_cold_start_surge_days_and_viral_peaks.csv,Cold-start forecasting,"Surge days and peaks, absolute error",11 systems compared. Both sets cover the top 10% of days by outcome across models with exported daily predictions.
+11_cold_start_exchange_listings_single_series.csv,Cold-start forecasting,"New listings, one series at a time, CRPS",13 systems compared.
+12_cold_start_exchange_listings_cross_series.csv,Cold-start forecasting,"New listings, with earlier launches, CRPS",8 systems compared (19 systems combined across single and cross-series tracks).
+13_cold_start_exchange_listings_largest_jumps.csv,Cold-start forecasting,"New listings, largest 10% of jumps (120 steps), CRPS",13 systems compared. Per-cohort top 10% of single-bar changes (120 steps) on new listings.
+14_live_risk_planning_institutional_baskets.csv,Live planning and repair,Planning on the five institutional baskets,6 systems compared. Evaluated on fixed validation-calibrated hypervolume reference points.
+15_live_risk_planning_cross_domain_electricity.csv,Live planning and repair,Cross-domain planning with electricity (four baskets),"6 systems compared. 2,180 steps across four baskets including European electricity."
+16_live_risk_planning_policy_under_shock.csv,Live planning and repair,"Policy under shock, 1,440 steps",9 systems compared.
+17_atomic_state_repair_modified_exchange_feed.csv,Live planning and repair,"A 40-bar fault, 920 later bars, modified feed",15 systems compared. Time column reports three-seed mean in milliseconds (Adapt-1 fast excise steady-state median is 771.66 ms).

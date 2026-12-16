@@ -1,0 +1,12 @@
+System,Family,Variogram score,MinCVaR95,Low quantile (5%),"Calibration error, Platt",Energy score,Tail worse than a random walk
+"Adapt-1, adaptive branches",Adapt-1,0.614436,0.850205,0.817042,0.033786,0.687054,0
+"Adapt-1, paired branches",Adapt-1,0.613670,0.849022,0.815586,0.036302,0.686005,0
+"Adapt-1, drift mode",Adapt-1,0.619514,0.846660,0.812917,0.039992,0.692374,0
+"Adapt-1, wide kernel",Adapt-1,0.621476,0.851564,0.818546,0.040803,,0
+Chronos-3 + copula,Pretrained Transformers,0.627071,0.920763,0.901197,0.052912,0.688356,3
+TimesFM-3,Pretrained Transformers,0.711722,0.879070,0.853508,0.054901,,1
+Chronos-3,Pretrained Transformers,0.859596,0.934959,,0.050804,,5
+CatBoost,Boosted trees,0.667908,1.007822,1.009289,0.072870,,4
+DCC-GARCH-t,Specialists,0.634517,0.868815,0.839196,0.058889,,2
+ADWIN forest,Other learners and baselines,0.633616,0.869764,0.839981,0.046910,,1
+Random walk,Other learners and baselines,1.000000,1.000000,1.000000,,,

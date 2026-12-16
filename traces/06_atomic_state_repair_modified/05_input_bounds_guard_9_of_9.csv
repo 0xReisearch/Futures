@@ -1,0 +1,10 @@
+feed_id,check_stage,blocked,accepted,rule_enforced
+replication_feed_01,initial_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_01,updated_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_01,updated_schema_added_signal,1,0,upper_bound_4.5
+replication_feed_02,initial_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_02,updated_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_02,updated_schema_added_signal,1,0,upper_bound_4.5
+replication_feed_03,initial_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_03,updated_schema_base_signal,1,0,upper_bound_4.5
+replication_feed_03,updated_schema_added_signal,1,0,upper_bound_4.5

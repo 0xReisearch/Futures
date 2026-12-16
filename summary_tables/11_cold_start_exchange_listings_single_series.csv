@@ -1,0 +1,13 @@
+System,Family,All steps,Steps 1 to 15,Steps 16 to 30,Steps 31 to 60,Coverage of the 90% range
+"Adapt-1, paired branches",Adapt-1,0.259963,0.272737,0.262940,0.252088,0.8550
+"Adapt-1, empirical cloud",Adapt-1,0.264365,0.279454,0.267790,0.255109,0.8550
+"Adapt-1, uniform kernel",Adapt-1,0.265107,0.275740,0.266362,0.259164,0.8300
+TimesFM-3,Pretrained Transformers,0.261417,0.271536,0.264722,0.254705,0.9025
+Chronos-3,Pretrained Transformers,0.262474,0.274761,0.267718,0.253710,0.9008
+LightGBM,Boosted trees,0.289460,0.311171,0.296989,0.274839,0.7908
+CatBoost,Boosted trees,0.297896,0.334621,0.300813,0.278074,0.6464
+CatBoost + CQR,Boosted trees,0.308398,0.333326,0.312163,0.294052,0.9694
+Online ridge,Other learners and baselines,0.265179,0.281673,0.268833,0.255106,0.8583
+ADWIN forest,Other learners and baselines,0.268935,0.282059,0.266568,0.263557,0.8428
+BOCPD,Other learners and baselines,0.274035,0.283977,0.273647,0.269258,0.8725
+Random walk,Other learners and baselines,0.317026,0.329985,0.326102,0.306009,0.8625

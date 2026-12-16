@@ -1,0 +1,15 @@
+System,Family,CRPS on largest jumps
+"Adapt-1, uniform kernel + causal conformal",Adapt-1,0.501754
+"Adapt-1, uniform kernel",Adapt-1,0.537710
+"Adapt-1, paired branches",Adapt-1,0.540775
+"Adapt-1, empirical cloud",Adapt-1,0.553407
+"Adapt-1, conditional-CDF state (cross)",Adapt-1,0.586286
+TimesFM-3,Pretrained Transformers,0.616805
+Chronos-3,Pretrained Transformers,0.641095
+CatBoost + CQR,Boosted trees,0.641087
+CatBoost,Boosted trees,0.760405
+LightGBM,Boosted trees,0.810592
+BOCPD,Other learners and baselines,0.537682
+Online ridge,Other learners and baselines,0.559959
+ADWIN forest,Other learners and baselines,0.577141
+Random walk,Other learners and baselines,0.909063

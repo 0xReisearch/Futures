@@ -1,0 +1,7 @@
+System,Family,Hypervolume,Steps past the limit,Pareto dominance,"Hypervolume, fine grid","Past the limit, fine grid",Traded per step
+"Adapt-1, tight kernel",Adapt-1,1.159785,0.017500,0.3173,1.062955,0.032172,0.1316
+"Adapt-1, adaptive regime",Adapt-1,1.007797,0.018470,0.2240,1.039920,0.032839,0.1418
+DCC-GARCH-t,Specialists,1.109926,0.027167,0.2667,1.065393,0.054228,0.5419
+Chronos-3 + copula,Pretrained Transformers,1.049447,0.017493,0.2267,1.059094,0.032598,0.5142
+Scenario average,Other learners and baselines,1.000000,0.018670,0.1760,1.000000,0.033228,0.1581
+Equal weight,Other learners and baselines,0.142601,0.206300,0.0160,0.122589,0.206300,0.0027

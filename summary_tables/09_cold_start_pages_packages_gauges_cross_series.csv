@@ -1,0 +1,9 @@
+System,Family,All three,Wikipedia pages,npm packages,River gauges
+"Adapt-1, shared cohort state",Adapt-1,0.212830,0.219980,0.319830,0.098679
+"Adapt-1, conditional-CDF shift",Adapt-1,0.214813,0.215868,0.333350,0.095221
+Chronos-3,Pretrained Transformers,0.180384,0.203566,0.248291,0.089296
+TimesFM-3,Pretrained Transformers,0.182070,0.201412,0.256263,0.088534
+CatBoost,Boosted trees,0.213748,0.218784,0.326024,0.096435
+LightGBM,Boosted trees,0.214573,0.220553,0.325312,0.097855
+Ridge across series,Other learners and baselines,0.216391,0.212788,0.336602,0.099783
+CatBoost + CQR,Boosted trees,0.218181,0.222029,0.330382,0.102133

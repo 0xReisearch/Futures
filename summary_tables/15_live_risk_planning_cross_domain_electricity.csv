@@ -1,0 +1,7 @@
+System,Family,Primary HV (bps²),Worst-case fail rate,Fine HV (bps²),Fine worst-case fail rate
+"Adapt-1, drift transport",Adapt-1,19158.33,0.021852,21047.29,0.044856
+"Adapt-1, uniform kernel",Adapt-1,9634.10,0.022222,12856.54,0.044856
+Chronos-3 + copula,Pretrained Transformers,19151.53,0.022222,20579.03,0.038889
+DCC-GARCH-t,Specialists,4739.23,0.022716,6065.04,0.052469
+Scenario average,Other learners and baselines,4704.40,0.020741,5941.00,0.045885
+Equal weight,Other learners and baselines,494.84,0.114000,609.30,0.114000

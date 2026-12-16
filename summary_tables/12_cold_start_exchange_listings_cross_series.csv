@@ -1,0 +1,10 @@
+System,Family,All steps,Steps 1 to 15,Steps 16 to 30,Steps 31 to 60,Coverage of the 90% range
+"Adapt-1, conditional-CDF state",Adapt-1,0.256772,0.256794,0.266196,0.252049,0.9233
+"Adapt-1, conditional-CDF state (extended)",Adapt-1,0.258003,0.256879,0.267407,0.253863,0.9242
+"Adapt-1, cross-cohort mode",Adapt-1,0.262152,0.264774,0.272373,0.255730,0.8708
+TimesFM-3,Pretrained Transformers,0.261417,0.271536,0.264722,0.254705,0.9025
+Chronos-3,Pretrained Transformers,0.262474,0.274761,0.267718,0.253710,0.9008
+CatBoost,Boosted trees,0.257174,0.254981,0.266537,0.253589,0.8733
+LightGBM,Boosted trees,0.257720,0.254888,0.268556,0.253718,0.8867
+CatBoost + CQR,Boosted trees,0.264088,0.269966,0.272079,0.257154,0.9381
+Ridge across launches,Other learners and baselines,0.262200,0.265118,0.271559,0.256061,0.8683

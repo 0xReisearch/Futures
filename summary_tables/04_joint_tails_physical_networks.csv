@@ -1,0 +1,9 @@
+System,Family,"Gulf waves, variogram","Northwest floods, MinCVaR95","Both, energy score"
+"Adapt-1, tight kernel",Adapt-1,0.938664,0.678605,0.730031
+"Adapt-1, paired branches",Adapt-1,0.937824,0.690933,0.730935
+Chronos-3 + copula,Pretrained Transformers,0.953272,0.713792,0.735459
+TimesFM-3,Pretrained Transformers,0.981608,0.693452,0.738637
+CatBoost,Boosted trees,1.007600,,
+CatBoost + CQR,Boosted trees,1.017800,0.725800,0.733548
+DCC-GARCH-t,Specialists,1.013051,0.745495,0.804582
+ADWIN forest,Other learners and baselines,0.952300,,

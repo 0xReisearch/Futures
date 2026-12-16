@@ -1,0 +1,626 @@
+{
+  "title": "Mirai: Futures in a Moving World \u2014 Verified Out-of-Sample Traces",
+  "release": "Adapt-1 0.2 <Mirai>",
+  "publisher": "Rei Labs",
+  "publication_date": "2026-12-16",
+  "total_trace_files": 38,
+  "total_summary_tables": 17,
+  "total_trace_rows": 329886,
+  "total_trace_bytes": 55243129,
+  "dataset_segregation": {
+    "unique_unmodified_empirical_datasets": 26,
+    "unmodified_empirical_traces": 33,
+    "modified_fault_injection_feeds": 4,
+    "modified_fault_injection_traces": 5
+  },
+  "planning_hypervolume_reference_points": {
+    "institutional_primary_ref_points": {
+      "institutional_us_rates_credit": [
+        -0.000505,
+        -0.019859
+      ],
+      "institutional_us_cyclical_sectors": [
+        -0.001531,
+        -0.032516
+      ],
+      "institutional_em_equities": [
+        -0.000367,
+        -0.050963
+      ],
+      "institutional_commodities_metals_ag": [
+        -0.000563,
+        -0.054595
+      ],
+      "institutional_global_fx": [
+        -0.000108,
+        -0.006756
+      ]
+    },
+    "institutional_fine_ref_points": {
+      "institutional_us_rates_credit": [
+        -0.000505,
+        -0.019859
+      ],
+      "institutional_us_cyclical_sectors": [
+        -0.001545,
+        -0.032516
+      ],
+      "institutional_em_equities": [
+        -0.000762,
+        -0.050963
+      ],
+      "institutional_commodities_metals_ag": [
+        -0.00066,
+        -0.054595
+      ],
+      "institutional_global_fx": [
+        -0.000137,
+        -0.006756
+      ]
+    },
+    "cross_domain_primary_ref_points": {
+      "cross_domain_high_freq_basket": [
+        -0.0001471,
+        -0.0076747
+      ],
+      "cross_domain_us_macro_sectors": [
+        -0.0002586,
+        -0.0242451
+      ],
+      "cross_domain_european_electricity": [
+        -0.0021904,
+        -0.0818268
+      ],
+      "cross_domain_fx_macro_cross": [
+        -0.0001261,
+        -0.009658
+      ]
+    },
+    "cross_domain_fine_ref_points": {
+      "cross_domain_high_freq_basket": [
+        -0.0001559,
+        -0.0076747
+      ],
+      "cross_domain_us_macro_sectors": [
+        -0.0002905,
+        -0.0242451
+      ],
+      "cross_domain_european_electricity": [
+        -0.0027795,
+        -0.0818268
+      ],
+      "cross_domain_fx_macro_cross": [
+        -0.0001429,
+        -0.009658
+      ]
+    }
+  },
+  "traces": [
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/01_institutional_us_rates_credit.csv",
+      "description": "Five institutional baskets (short history)",
+      "rows": 160,
+      "columns": 117,
+      "bytes": 212741,
+      "sha256": "c565a6b1eacc1fb094a2a47b83a088b3271318a3fbedd96857926d1097e1010f"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/02_institutional_us_cyclical_sectors.csv",
+      "description": "Five institutional baskets (short history)",
+      "rows": 160,
+      "columns": 117,
+      "bytes": 213383,
+      "sha256": "b3cd2eb064d86e13badf95499a0649f4936d3366054ce914ec56b879b77db27c"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/03_institutional_em_equities.csv",
+      "description": "Five institutional baskets (deep archive, 924-day start)",
+      "rows": 500,
+      "columns": 117,
+      "bytes": 654689,
+      "sha256": "2744a6d4aa5c195c9c30a795885accdcf0544d7dd06f6a9a09624fcd0bd359ba"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/04_institutional_commodities_metals_ag.csv",
+      "description": "Five institutional baskets (deep archive, 924-day start)",
+      "rows": 500,
+      "columns": 117,
+      "bytes": 659868,
+      "sha256": "929e3456dff9165cb17e480d050e520ae6d29b99d771d608c476c07a3118b656"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/05_institutional_global_fx.csv",
+      "description": "Five institutional baskets (deep archive, 924-day start)",
+      "rows": 500,
+      "columns": 117,
+      "bytes": 653103,
+      "sha256": "e19d0bcf10f04ad892c7b5da6ea690fa55b050d2dbb8de19c9573dce2f2e0d04"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/06_physical_pnw_river_gauges.csv",
+      "description": "Physical network: Pacific Northwest river gauges (5D, daily)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 291920,
+      "sha256": "e80d4e674d0be6af0694d9dc90f0eeae4f641d10ae35478e6691456b86ad67eb"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/07_physical_gulf_storm_buoys.csv",
+      "description": "Physical network: Gulf of Mexico storm buoys (5D, 12-hour)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 291926,
+      "sha256": "d0c3e36369b08365967554558b437fb80b44a4b717f297fce10eebe94d961f23"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/08_mixed_heavy_tail_basket_1.csv",
+      "description": "Heavy-tail mixed basket 1 (4D, hourly)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 292851,
+      "sha256": "da62a5e4f1ee9ec7417a09bb96c373ec6567d2fff4384196b64a86547a88b41b"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/09_mixed_heavy_tail_basket_2.csv",
+      "description": "Heavy-tail mixed basket 2 (5D, hourly)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 292655,
+      "sha256": "20217e232628b9b710e7d0a377be2ce3461824dd105a7352bb4151ed589c8158"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/10_mixed_em_fx_cross.csv",
+      "description": "Heavy-tail mixed basket 3: EM FX cross (4D, daily)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 291073,
+      "sha256": "84d011d6f87f67798fe814052142f680fe51898cd472d62387fdc021511b644c"
+    },
+    {
+      "section": "01_joint_tails",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/01_joint_tails/11_mixed_energy_mining_etfs.csv",
+      "description": "Heavy-tail mixed basket 4: Energy & mining ETFs (4D, daily)",
+      "rows": 280,
+      "columns": 93,
+      "bytes": 293001,
+      "sha256": "05a4cc7f78f61e15643be068b2fc2e22f16ba5bcb7084466207e2b8320098580"
+    },
+    {
+      "section": "02_constrained_probabilities",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/02_constrained_probabilities/01_delaware_flood_ladder_standard.csv",
+      "description": "Delaware River flood ladder \u2014 Standard exceedance evaluation (100 flood events x 5 levels x 3 seeds)",
+      "rows": 1500,
+      "columns": 15,
+      "bytes": 172822,
+      "sha256": "461551e9d0370eb6cf42c03e432befb1f25e7b9f6cd79b2935df63d42c673935"
+    },
+    {
+      "section": "02_constrained_probabilities",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/02_constrained_probabilities/02_delaware_flood_ladder_symmetric.csv",
+      "description": "Delaware River flood ladder \u2014 Symmetric exceedance & complement evaluation (100 flood events x 5 levels x 3 seeds)",
+      "rows": 1500,
+      "columns": 28,
+      "bytes": 348712,
+      "sha256": "68e37083e098c20d743b26cc7fe15989ffbc70060e6b7d9964de3a4d0ae0fa71"
+    },
+    {
+      "section": "03_unseen_networks",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/03_unseen_networks/01_ohio_river_unseen_basin.csv",
+      "description": "Ohio River unseen basin (28 gauges, 690 rows x 3 seeds)",
+      "rows": 2070,
+      "columns": 24,
+      "bytes": 462812,
+      "sha256": "14cc17e4c911009ab5208b2ed4bf7eb95226237ac6c259ed53ff1e716b2c577d"
+    },
+    {
+      "section": "03_unseen_networks",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/03_unseen_networks/02_european_power_grid_unseen_zones.csv",
+      "description": "European power grid unseen zones (14 zones, 1,080 rows x 3 seeds)",
+      "rows": 3240,
+      "columns": 24,
+      "bytes": 737708,
+      "sha256": "219b0ab441d13ba6217af6d1908f13f4881c49adfe2c7bde8687ed3612d87397"
+    },
+    {
+      "section": "03_unseen_networks",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/03_unseen_networks/03_upper_mississippi_unseen_basin.csv",
+      "description": "Upper Mississippi unseen basin (33 gauges, 951 rows x 3 seeds)",
+      "rows": 2853,
+      "columns": 27,
+      "bytes": 691549,
+      "sha256": "e12256631d35cff629e1c4d0d2447aa7f9542f6d17c67240ee3f72143ec76b38"
+    },
+    {
+      "section": "04_cold_start_forecasting",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/04_cold_start_forecasting/01_wikipedia_new_articles.csv",
+      "description": "Cold-start: 14 new Wikipedia articles (840 steps)",
+      "rows": 840,
+      "columns": 46,
+      "bytes": 342634,
+      "sha256": "740f01d6e42c81ef55da554f7ccf2b8f66f523517b8f516817d3a58b88de57f7"
+    },
+    {
+      "section": "04_cold_start_forecasting",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/04_cold_start_forecasting/02_npm_new_packages.csv",
+      "description": "Cold-start: 14 new npm packages (840 steps)",
+      "rows": 840,
+      "columns": 46,
+      "bytes": 349221,
+      "sha256": "f51c2e2368d242fe6134283d79b647a0ad1b6db6dfcdcd1eb24322a81382be63"
+    },
+    {
+      "section": "04_cold_start_forecasting",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/04_cold_start_forecasting/03_usgs_river_gauges.csv",
+      "description": "Cold-start: 14 new USGS river gauges (840 steps)",
+      "rows": 840,
+      "columns": 46,
+      "bytes": 344978,
+      "sha256": "0fdb84eee046498192185975323e361f6fb3382fab2e8006caa7ecdf0d2bcf84"
+    },
+    {
+      "section": "04_cold_start_forecasting",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/04_cold_start_forecasting/04_exchange_spot_listings_single_series.csv",
+      "description": "Cold-start: 20 new exchange spot listings, single-series track (1,200 steps)",
+      "rows": 1200,
+      "columns": 77,
+      "bytes": 1012398,
+      "sha256": "cd1b64894e1da64b2faa549097b276feb1c8266c6a592eaae7f4da90a96cedeb"
+    },
+    {
+      "section": "04_cold_start_forecasting",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/04_cold_start_forecasting/05_exchange_spot_listings_cross_series.csv",
+      "description": "Cold-start: 20 new exchange spot listings, cross-series track (1,200 steps)",
+      "rows": 1200,
+      "columns": 52,
+      "bytes": 680900,
+      "sha256": "568118a3eda3b066d2bc386193aefacd6b772138cf9b4e22f37983b2b01fd46b"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/01_institutional_us_rates_credit_planning.csv",
+      "description": "Live risk planning (institutional, full 9-point risk grid): institutional_us_rates_credit",
+      "rows": 8640,
+      "columns": 13,
+      "bytes": 1254353,
+      "sha256": "be0afa910866157dce9a74e604bca2aebcf5201725e71a527713a75f9d9533fe"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/02_institutional_us_cyclical_sectors_planning.csv",
+      "description": "Live risk planning (institutional, full 9-point risk grid): institutional_us_cyclical_sectors",
+      "rows": 8640,
+      "columns": 13,
+      "bytes": 1286368,
+      "sha256": "570dbd6f492a0507ec22d8f943d45e1de2b73d916ba4f5aed90d673692a1688f"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/03_institutional_em_equities_planning.csv",
+      "description": "Live risk planning (institutional, full 9-point risk grid): institutional_em_equities",
+      "rows": 27000,
+      "columns": 13,
+      "bytes": 3815090,
+      "sha256": "0f2f0375927f329ab5c80ccbfda7a3523c94d55158a5f8cc79e05e913f812919"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/04_institutional_commodities_metals_ag_planning.csv",
+      "description": "Live risk planning (institutional, full 9-point risk grid): institutional_commodities_metals_ag",
+      "rows": 27000,
+      "columns": 13,
+      "bytes": 4081769,
+      "sha256": "6007930ecac340c4afcfcf4d934b12de80eb36e69049934ccc70a756527d8469"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/05_institutional_global_fx_planning.csv",
+      "description": "Live risk planning (institutional, full 9-point risk grid): institutional_global_fx",
+      "rows": 27000,
+      "columns": 13,
+      "bytes": 3758559,
+      "sha256": "3e22c9d4e17995ad958b82af5163a4d7e67d96c956d6f55236f77076bed2632e"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/06_cross_domain_basket_1_planning.csv",
+      "description": "Cross-domain live risk planning (full 9-point risk grid): cross_domain_high_freq_basket",
+      "rows": 54000,
+      "columns": 13,
+      "bytes": 7788724,
+      "sha256": "4b33fd18b62c988a72a4fd305b6c530ecf48ce1d65b434e746a95a43a3ba72e6"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/07_cross_domain_us_macro_sectors_planning.csv",
+      "description": "Cross-domain live risk planning (full 9-point risk grid): cross_domain_us_macro_sectors",
+      "rows": 48600,
+      "columns": 13,
+      "bytes": 7024923,
+      "sha256": "6b8b5176c80cd710cd09944639a44b00b2e2a197cfded7efce864af9916c39d2"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/08_cross_domain_european_electricity_planning.csv",
+      "description": "Cross-domain live risk planning (full 9-point risk grid): cross_domain_european_electricity",
+      "rows": 45000,
+      "columns": 13,
+      "bytes": 6666284,
+      "sha256": "d6bc71775aab626fa071791cedc2e75e1df871fd2d2ab22eb526440652c060fb"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/09_cross_domain_fx_macro_cross_planning.csv",
+      "description": "Cross-domain live risk planning (full 9-point risk grid): cross_domain_fx_macro_cross",
+      "rows": 48600,
+      "columns": 13,
+      "bytes": 6908046,
+      "sha256": "89a522ca665ba4616142f8db02e238947b61ff0daeb7371d24a78572eb4bc947"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/10_shock_policy_commodities.csv",
+      "description": "Policy under shock: shock_regime_commodities (3 seeds)",
+      "rows": 4320,
+      "columns": 13,
+      "bytes": 574586,
+      "sha256": "ddf24ef19d52207c0aff03caa4759ef3ea7a1c2de5e9c520de33bbe20084904f"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/11_shock_policy_em_equities.csv",
+      "description": "Policy under shock: shock_regime_em_equities (3 seeds)",
+      "rows": 4320,
+      "columns": 13,
+      "bytes": 571933,
+      "sha256": "4dddcb1453ac67246599028d5691c2dbeaf663252a8035c291e0531d36631b81"
+    },
+    {
+      "section": "05_live_risk_planning",
+      "dataset_class": "unmodified_empirical",
+      "file": "traces/05_live_risk_planning/12_shock_policy_us_macro_credit.csv",
+      "description": "Policy under shock: shock_regime_us_macro_credit (3 seeds)",
+      "rows": 4320,
+      "columns": 13,
+      "bytes": 587399,
+      "sha256": "ea0960bfa8f13495608906138bf611bcde94c663cc32ec472a4b67dfd0dec11d"
+    },
+    {
+      "section": "06_atomic_state_repair_modified",
+      "dataset_class": "modified_fault_injection",
+      "file": "traces/06_atomic_state_repair_modified/01_modified_exchange_feed_primary_920bars.csv",
+      "description": "Modified 12-hour exchange feed: 40-bar fault injected, 920 untouched bars scored x 3 seeds (15 systems)",
+      "rows": 2760,
+      "columns": 63,
+      "bytes": 1619113,
+      "sha256": "74073ecb0433200be5330a8e912bb46b65eecec94e271a0f524b6cffc65be969"
+    },
+    {
+      "section": "06_atomic_state_repair_modified",
+      "dataset_class": "modified_fault_injection",
+      "file": "traces/06_atomic_state_repair_modified/02_modified_exchange_feed_replication_1.csv",
+      "description": "Modified exchange feed replication: replication_feed_01 (0.0000 bps atomic excision)",
+      "rows": 34,
+      "columns": 15,
+      "bytes": 5179,
+      "sha256": "fa499afc71a819b17e70ac2c576efe0e2bad690605ccc5df566de903e99221cb"
+    },
+    {
+      "section": "06_atomic_state_repair_modified",
+      "dataset_class": "modified_fault_injection",
+      "file": "traces/06_atomic_state_repair_modified/03_modified_exchange_feed_replication_2.csv",
+      "description": "Modified exchange feed replication: replication_feed_02 (0.0000 bps atomic excision)",
+      "rows": 34,
+      "columns": 15,
+      "bytes": 5157,
+      "sha256": "685b147e8f34f0c90ae3813aecc5827b105fa770b0fc73a2fcf7a8ea06b11005"
+    },
+    {
+      "section": "06_atomic_state_repair_modified",
+      "dataset_class": "modified_fault_injection",
+      "file": "traces/06_atomic_state_repair_modified/04_modified_exchange_feed_replication_3.csv",
+      "description": "Modified exchange feed replication: replication_feed_03 (0.0000 bps atomic excision)",
+      "rows": 26,
+      "columns": 15,
+      "bytes": 4045,
+      "sha256": "15d513ebbda9b9ba017b4e03c9e3dcf7db853f3f8939bfc79f3f534ff482593b"
+    },
+    {
+      "section": "06_atomic_state_repair_modified",
+      "dataset_class": "modified_fault_injection",
+      "file": "traces/06_atomic_state_repair_modified/05_input_bounds_guard_9_of_9.csv",
+      "description": "Input bounds guard audit across 3 replication feeds (9 of 9 blocked)",
+      "rows": 9,
+      "columns": 5,
+      "bytes": 657,
+      "sha256": "fcc699a5d7d7e58303621bde691f568a7fa57f2d536d2b190153bcd175d7ed63"
+    }
+  ],
+  "summary_tables": [
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/00_index.csv",
+      "rows": 17,
+      "columns": 4,
+      "bytes": 3275,
+      "sha256": "f495a0797865724ebb67150f99235aae346fab572338614a3342d0af1882f932"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/01_joint_tails_eleven_baskets.csv",
+      "rows": 11,
+      "columns": 8,
+      "bytes": 946,
+      "sha256": "6afc4f6c635ed43716ced5811b48697da5df76933c8534dc21e9820de5b5f8b2"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/02_joint_tails_five_institutional_baskets.csv",
+      "rows": 13,
+      "columns": 10,
+      "bytes": 1460,
+      "sha256": "ab39cd6ac4a75a824adca617f5be55260b4dde021395cd45ae9043f7bb747ec0"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/03_joint_tails_three_deep_archive_baskets.csv",
+      "rows": 13,
+      "columns": 8,
+      "bytes": 1048,
+      "sha256": "a5f4125ee6cda83e18d419f2c7ebed35bea23010ee18007b190c4f3576506f5f"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/04_joint_tails_physical_networks.csv",
+      "rows": 8,
+      "columns": 5,
+      "bytes": 535,
+      "sha256": "0b342986a4b58f486c920aba012e42bcde9c0fc1417c813cc47e7a3bd07648c6"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/05_joint_tails_four_mixed_baskets.csv",
+      "rows": 10,
+      "columns": 6,
+      "bytes": 689,
+      "sha256": "db22b167e4b593366e2a08d758c25e75d577006e15d76b017374ec08438c9e09"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/06_constrained_probabilities_delaware_flood_ladder.csv",
+      "rows": 12,
+      "columns": 10,
+      "bytes": 1411,
+      "sha256": "6798190f2fd0ed4c1f514bf6dbd1316cc134e66b537b355468b3a9393f7adcd2"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/07_unseen_networks_rivers_and_power_grid.csv",
+      "rows": 10,
+      "columns": 11,
+      "bytes": 1186,
+      "sha256": "ca2e43e88c7d7c97699cb16aba38fd57f64fee95154b0d1ec846ec60f66b60e1"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/08_cold_start_pages_packages_gauges_single_series.csv",
+      "rows": 7,
+      "columns": 6,
+      "bytes": 567,
+      "sha256": "49f12564263b8a17b61af3bf0c33dde179224468e94c50d64fd6fddb6f48da55"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/09_cold_start_pages_packages_gauges_cross_series.csv",
+      "rows": 8,
+      "columns": 6,
+      "bytes": 626,
+      "sha256": "794f0537c8e0d86b67ecc4a407021787b6c401b8099fc4de2e47906779c208bb"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/10_cold_start_surge_days_and_viral_peaks.csv",
+      "rows": 5,
+      "columns": 4,
+      "bytes": 269,
+      "sha256": "df6a7fd493a110c22832948f5829c8d8436c6f4832d1252709361fd765a6d6f6"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/11_cold_start_exchange_listings_single_series.csv",
+      "rows": 12,
+      "columns": 7,
+      "bytes": 1017,
+      "sha256": "8cebcebf14aca81fd11b82a0ad80359ed96b7c9e6f98ecfb05ae8b5f10d58e9f"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/12_cold_start_exchange_listings_cross_series.csv",
+      "rows": 9,
+      "columns": 7,
+      "bytes": 805,
+      "sha256": "b5307c95a4b6375a571618428b712b543f5f4470cad9e197de816f6f02326308"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/13_cold_start_exchange_listings_largest_jumps.csv",
+      "rows": 14,
+      "columns": 3,
+      "bytes": 671,
+      "sha256": "f1bc27d2ce7c255957c4547b17694dd8056715e527e9cf2773041026a3761e47"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/14_live_risk_planning_institutional_baskets.csv",
+      "rows": 6,
+      "columns": 8,
+      "bytes": 655,
+      "sha256": "675f48d67f5f3682fc87dc479ab8a9c49808d225b8b19128dd87e211f0dad228"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/15_live_risk_planning_cross_domain_electricity.csv",
+      "rows": 6,
+      "columns": 6,
+      "bytes": 527,
+      "sha256": "6caf3a870ec88ece12580a38478fc857d43ffab1d2f3a5aed5510fd03fc01eef"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/16_live_risk_planning_policy_under_shock.csv",
+      "rows": 9,
+      "columns": 6,
+      "bytes": 782,
+      "sha256": "2873cab7c64e575a1503c3e2e848775b8093db3df57c280e715bf5de89abac03"
+    },
+    {
+      "section": "summary_tables",
+      "file": "summary_tables/17_atomic_state_repair_modified_exchange_feed.csv",
+      "rows": 15,
+      "columns": 7,
+      "bytes": 1302,
+      "sha256": "80833579ff2162ef28546853fcace5fc9dfea524e1183def659df1ded6938dda"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+System,Family,"Mean residue, bps","Largest residue, bps",CRPS,Absolute error,"Time, ms"
+"Adapt-1, atomic excise",Adapt-1,0.0000,0.0000,0.012662,0.016655,4871.57
+"Adapt-1, fast excise",Adapt-1,0.0000,0.0000,0.013214,0.017287,1909.77
+"Adapt-1, full reset",Adapt-1,0.0000,0.0000,0.013270,0.017453,5521.36
+"Adapt-1, unexcised control",Adapt-1,36.9232,157.4704,0.013368,0.017533,1993.55
+"CatBoost + CQR, retrained",Boosted trees,0.0000,0.0000,0.012684,0.016713,263.47
+"CatBoost, retrained",Boosted trees,0.0000,0.0000,0.012720,0.016679,100.49
+"CatBoost MultiQ, retrained",Boosted trees,0.0000,0.0000,0.013182,0.016713,263.47
+"XGBoost, retrained",Boosted trees,0.0000,0.0000,0.012794,0.016745,49.49
+"LightGBM, retrained",Boosted trees,0.0000,0.0000,0.012996,0.017010,29.74
+"PyTorch MLP, retrained",Other learners and baselines,0.0000,0.0000,0.013350,0.017472,22.78
+"Ridge, retrained",Other learners and baselines,0.0000,0.0000,0.013340,0.017445,0.62
+"Online ridge, 64-bar window",Other learners and baselines,0.0000,0.0000,0.013553,0.017569,0.33
+"PyTorch MLP, fine-tuned",Other learners and baselines,39.0184,250.9265,0.013514,0.017846,26.21
+Online ridge,Other learners and baselines,50.4225,108.5062,0.013418,0.018188,0.61
+ADWIN forest,Other learners and baselines,71.2401,358.1914,0.014255,0.018787,793.91

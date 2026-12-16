@@ -1,0 +1,10 @@
+System,Family,After the penalty,Utility,Steps past a limit,Shock detection AUROC
+"Adapt-1, active risk (primary)",Adapt-1,0.170421,0.171809,0.032639,0.970388
+"Adapt-1, active risk (secondary)",Adapt-1,0.157439,0.175494,0.050695,0.970388
+"Adapt-1, transition planning",Adapt-1,0.146028,0.172417,0.054861,0.952486
+Lagrangian bandit,Specialists,0.166169,0.166169,0.041667,0.991928
+Online MLP,Other learners and baselines,0.154830,0.168719,0.052778,0.991928
+Conformal ridge,Other learners and baselines,0.152968,0.159912,0.047917,0.991928
+CatBoost + Mahalanobis,Boosted trees,0.150778,0.163278,0.046528,0.991928
+Fixed conservative policy,Other learners and baselines,0.100000,0.100000,0.000000,0.500000
+Discounted LinUCB,Other learners and baselines,0.026917,0.163028,0.118056,0.991928

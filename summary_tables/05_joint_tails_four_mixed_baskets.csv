@@ -1,0 +1,11 @@
+System,Family,Variogram score,Net return,Energy score,"Joint Brier, Platt"
+"Adapt-1, adaptive forgetting",Adapt-1,0.622211,0.228271,0.685307,0.121997
+"Adapt-1, forgetting branches",Adapt-1,0.620079,-0.072768,0.682432,0.122939
+"Adapt-1, wide kernel",Adapt-1,0.632455,0.150207,0.684735,0.123667
+Chronos-3 + copula,Pretrained Transformers,0.651409,-0.106619,,0.124000
+TimesFM-3,Pretrained Transformers,0.813590,-0.163513,,
+Chronos-3,Pretrained Transformers,1.085730,-0.018678,,
+CatBoost,Boosted trees,0.695112,-0.233631,,
+DCC-GARCH-t,Specialists,0.634314,-0.406624,0.683717,0.125930
+ADWIN forest,Other learners and baselines,,-0.490491,,
+Random walk,Other learners and baselines,,-0.567270,,

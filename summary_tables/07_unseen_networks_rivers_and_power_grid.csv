@@ -1,0 +1,11 @@
+System,Family,"Ohio River, absolute error",Spread over seeds,"Ohio River, CRPS",Ohio and power grid,"Upper Mississippi, RMSE","Upper Mississippi, absolute error","Upper Mississippi, spike log loss","Power grid, absolute error","Power grid, CRPS"
+"Adapt-1, relational blend / scaled",Adapt-1,0.025961,0.000480,0.021067,0.860037,0.071150,0.037028,0.362938,9.6421,7.5794
+"Adapt-1, typed entity pooling",Adapt-1,0.028008,0.000524,0.022436,0.893300,,,,9.6421,7.5794
+"Adapt-1, neighborhood pooling",Adapt-1,0.026244,0.000240,0.021361,,,0.038953,0.362068,,
+XGBoost,Boosted trees,0.030662,0.001486,0.023416,1.010602,0.073285,0.040440,0.382321,11.2726,9.1844
+CatBoost,Boosted trees,0.031930,0.002725,0.023822,0.998312,0.073473,0.038533,0.466584,10.5633,8.4486
+LightGBM,Boosted trees,0.037725,0.003538,,1.119568,0.073135,0.040840,0.372129,11.2444,9.0674
+MPNN graph network,Specialists,0.030166,0.002466,0.023784,0.939709,0.073290,0.039776,0.363458,9.9068,7.8411
+GraphSAGE,Specialists,0.031162,0.003021,,1.019336,,,,11.2843,8.8384
+Random walk,Other learners and baselines,0.030219,0.000000,0.023412,1.000000,,,,11.1991,8.8649
+PyTorch MLP,Other learners and baselines,,,,1.260360,,,,11.6486,9.2073

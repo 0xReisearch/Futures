@@ -1,0 +1,13 @@
+System,Family,"Brier, Standard","Log loss, Standard","Crossed rungs, Standard","Brier, Symmetric","Log loss, Symmetric","Crossed rungs, Symmetric",Largest |P + Q − 1|,Share off by more than 0.05
+"Adapt-1, zero-violation",Adapt-1,0.095755,0.329051,0.000000,0.098646,0.339389,0.000000,0.000000,0.000
+"Adapt-1, counterpart refit",Adapt-1,,,,0.098584,0.339053,0.000000,0.000000,0.000
+"Adapt-1, projected CDF",Adapt-1,0.092732,0.321326,0.047500,0.097600,0.344456,0.045000,0.000000,0.000
+"Adapt-1, unconstrained ablation",Adapt-1,0.097852,0.333551,0.000000,0.102538,0.358170,0.000000,0.393656,
+"Adapt-1, unconstrained pair ablation",Adapt-1,0.102614,0.340690,0.067500,0.106230,0.372542,0.045833,0.346538,
+CatBoost,Boosted trees,0.098107,0.329663,0.002500,0.104861,0.367739,0.002500,0.185017,0.095
+LightGBM,Boosted trees,0.099239,0.342411,0.061667,0.108918,0.382175,0.057500,0.108415,0.029
+XGBoost,Boosted trees,0.101528,0.345683,0.039167,0.106680,0.371562,0.029167,0.134810,0.051
+MPNN graph network,Specialists,0.099903,0.332293,0.014167,0.102893,0.342741,0.012500,0.417945,0.268
+PyTorch MLP,Other learners and baselines,0.103317,0.356087,0.030833,0.104759,0.377711,0.044167,0.672380,0.299
+Logistic + Platt,Other learners and baselines,0.109168,0.363384,0.000000,0.110795,0.373978,0.000000,0.000000,0.000
+Climatology,Other learners and baselines,0.194200,0.574001,0.000000,0.194200,0.574001,0.000000,0.000000,0.000

@@ -1,0 +1,6 @@
+System,Family,"Surge days, 165","Wikipedia peaks, 87"
+"Adapt-1, best setting",Adapt-1,0.3461,0.4708
+"Adapt-1, second setting",Adapt-1,0.3665,
+Chronos-3,Pretrained Transformers,0.3836,0.5039
+TimesFM-3,Pretrained Transformers,0.4101,0.5423
+CatBoost,Boosted trees,0.3964,

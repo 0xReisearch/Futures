@@ -1,0 +1,14 @@
+System,Family,Energy score,Variogram score,Joint Brier,MinCVaR95,Net return,Sharpe ratio
+"Adapt-1, adaptive",Adapt-1,0.672479,0.583748,0.098272,0.878412,0.4685,
+"Adapt-1, wide kernel",Adapt-1,0.674368,0.573686,0.097735,0.884131,0.3328,
+"Adapt-1, drift mode",Adapt-1,0.674824,0.579137,0.097675,0.880540,0.5510,
+"Adapt-1, drift composition",Adapt-1,0.682777,0.584010,,0.865730,0.6990,0.5061
+Chronos-3 + copula,Pretrained Transformers,0.675414,0.593979,0.099868,0.937045,0.0253,0.0259
+Chronos-3,Pretrained Transformers,0.690123,0.762385,,0.947579,-0.0318,
+TimesFM-3,Pretrained Transformers,0.694608,0.656761,,0.896743,0.0184,
+CatBoost,Boosted trees,0.697586,0.615900,,1.009973,0.6238,0.4592
+CatBoost + CQR,Boosted trees,0.701161,0.650453,,0.897221,0.2843,
+DCC-GARCH-t,Specialists,0.680204,0.608218,,0.900971,-0.0493,
+Online ridge,Other learners and baselines,0.682383,0.582886,,0.888354,0.3546,
+ADWIN forest,Other learners and baselines,0.688876,0.583037,,0.898107,0.1446,
+Random walk,Other learners and baselines,1.000000,1.000000,,1.000000,-0.5175,

@@ -1,0 +1,8 @@
+System,Family,All three,Wikipedia pages,npm packages,River gauges
+"Adapt-1, single-series adaptive",Adapt-1,0.213808,0.221278,0.323228,0.096918
+"Adapt-1, single-series empirical cloud",Adapt-1,0.216666,0.218104,0.328834,0.103060
+"Adapt-1, single-series drift mode",Adapt-1,0.222483,0.221627,0.342715,0.103108
+Chronos-3,Pretrained Transformers,0.180384,0.203566,0.248291,0.089296
+TimesFM-3,Pretrained Transformers,0.182070,0.201412,0.256263,0.088534
+LightGBM,Boosted trees,0.209133,0.219707,0.304863,0.102829
+CatBoost,Boosted trees,0.216805,0.219128,0.321920,0.109367
